@@ -1,3 +1,4 @@
+import base64
 import json
 from datetime import datetime
 import numpy as np
@@ -9,7 +10,25 @@ from firebase_admin import credentials, firestore
 
 # --- 1. Page Setup ---
 st.set_page_config(page_title="Student Analytics", layout="wide")
-st.title("Student Performance & Attendance Analytics")
+st.title("Student Performance & Attendance Analytics")4
+
+def set_background(image_file):
+    with open(image_file, "rb") as f:
+        encoded = base64.b64encode(f.read()).decode()
+    st.markdown(f"""
+        <style>
+        .stApp {{
+            background-image: linear-gradient(rgba(248, 250, 252, 0.86), rgba(248, 250, 252, 0.86)),
+                              url("data:image/jpeg;base64,{encoded}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }}
+        </style>
+    """, unsafe_allow_html=True)
+
+set_background("bg.jpg")
+
 
 # --- 2. Connect to Firebase ---
 @st.cache_resource
