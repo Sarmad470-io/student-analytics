@@ -10,7 +10,23 @@ from firebase_admin import credentials, firestore
 
 # --- 1. Page Setup ---
 st.set_page_config(page_title="Student Analytics", layout="wide")
-st.title("Student Performance & Attendance Analytics")
+st.set_page_config(page_title="Parhai Ka Meezan", page_icon="⚖️", layout="wide")
+st.markdown("""
+    <div style="
+        background: rgba(255, 255, 255, 0.88);
+        padding: 20px 28px;
+        border-radius: 14px;
+        border-left: 6px solid #0F766E;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        margin-bottom: 20px;
+    ">
+        <h1 style="margin: 0; color: #0F172A; font-size: 2.2rem;">⚖️ Parhai Ka Meezan</h1>
+        <p style="margin: 6px 0 0 0; color: #475569; font-size: 1.05rem;">
+            Student Performance & Attendance Analytics
+        </p>
+    </div>
+""", unsafe_allow_html=True)
+
 
 def set_background(image_file):
     with open(image_file, "rb") as f:
