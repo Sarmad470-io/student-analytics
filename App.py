@@ -44,7 +44,7 @@ def set_background(image_file):
     """, unsafe_allow_html=True)
 
 set_background("bg.jpg")
-st.image("cartoon.jpg", width=130)
+st.image("cartoon.png", width=130)
 
 
 # --- 2. Connect to Firebase ---
