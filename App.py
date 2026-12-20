@@ -10,7 +10,7 @@ from firebase_admin import credentials, firestore
 
 # --- 1. Page Setup ---
 st.set_page_config(page_title="Student Analytics", layout="wide")
-st.title("Student Performance & Attendance Analytics")4
+st.title("Student Performance & Attendance Analytics")
 
 def set_background(image_file):
     with open(image_file, "rb") as f:
