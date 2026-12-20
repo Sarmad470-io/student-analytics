@@ -44,12 +44,7 @@ def set_background(image_file):
     """, unsafe_allow_html=True)
 
 set_background("bg.jpg")
-c_title, c_toon = st.columns([4, 1])
-with c_title:
-    st.title("⚖️ Parhai Ka Meezan")
-    st.caption("Student Performance & Attendance Analytics")
-with c_toon:
-    st.image("https://giphy.com", width=110)
+st.image("cartoon.png", width=130)
 
 
 # --- 2. Connect to Firebase ---
