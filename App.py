@@ -196,9 +196,3 @@ if st.button("Save Report to Firebase", type="primary"):
         "students": data.to_dict(orient="records"),
     })
     st.success(f"Report saved to Firebase! Document ID: {doc_ref.id}")
-```[cite: 1]
-
-### Why this is easier to read
-* **Small functions:** Data cleaning and chart creation are split out so you don't have to scroll through one giant `if` block[cite: 1].
-* **Early stop (`st.stop()`):** Handles missing files right away, reducing indentation for the rest of the app[cite: 1].
-* **Unused import removed:** Dropped `json` since it wasn't being used[cite: 1].
